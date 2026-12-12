@@ -4,5 +4,5 @@ pnpm lint
 pnpm build
 jest --coverage --coverageReporters="json-summary"
 node ./.scripts/update-coverage-badge.js
-git add README.md
+git add README.cs.md
 pnpm lint-staged
